@@ -1,0 +1,4 @@
+# Ignora todos os package.json em qualquer pasta
+**/package.json
+**/package-lock.json
+**/node_modules
